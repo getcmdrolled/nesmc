@@ -1,0 +1,1 @@
+$data modify storage nes:bus cpu_vram[$(mirror_addr)] set from storage nes:bus arg1

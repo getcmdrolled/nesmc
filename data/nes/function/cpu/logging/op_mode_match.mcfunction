@@ -1,0 +1,1 @@
+$data modify storage nes:cpu log_mode set from storage nes:cpu op2mode[$(op)]

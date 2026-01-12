@@ -1,0 +1,1 @@
+data modify storage nes:cpu log_out append value "           "

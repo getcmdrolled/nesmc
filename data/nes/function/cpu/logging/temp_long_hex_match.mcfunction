@@ -1,0 +1,1 @@
+$data modify storage nes:cpu log_out append from storage nes:cpu hex4b[$(log_temp)]

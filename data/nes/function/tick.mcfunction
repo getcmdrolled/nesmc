@@ -1,0 +1,1 @@
+function nes:cpu/tick

@@ -1,0 +1,1 @@
+$execute store result score !log_bytes math run data get storage nes:cpu op2bytes[$(op)]

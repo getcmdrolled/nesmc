@@ -1,0 +1,1 @@
+$return run data get storage nes:cpu program[$(mirror_addr)]
