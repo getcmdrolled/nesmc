@@ -12,4 +12,4 @@ execute if data storage nes:cpu {cpu_temp:1} store result storage nes:cpu pc int
 
 # increment pc only if it is true
 #execute if data storage nes:cpu {cpu_temp:1} store result score !cpu_temp math run data get storage nes:cpu pc
-#execute if data storage nes:cpu {cpu_temp:1} store result storage nes:cpu pc int 1 run scoreboard players operation !cpu_temp math += !one math
+#execute if data storage nes:cpu {cpu_temp:1} store result storage nes:cpu pc int 1 run scoreboard players operation !cpu_temp math += !1 math

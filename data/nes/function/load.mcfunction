@@ -9,20 +9,20 @@ gamerule maxCommandForkCount 8388608
 
 # global math objective, practically the only thing used
 scoreboard objectives add math dummy
-scoreboard players set !minusone math -1
-scoreboard players set !zero math 0
-scoreboard players set !one math 1
-scoreboard players set !two math 2
-scoreboard players set !four math 4
-scoreboard players set !eight math 8
-scoreboard players set !sixteen math 16
-scoreboard players set !thirtytwo math 32
-scoreboard players set !sixtyfour math 64
-scoreboard players set !onetwentyeight math 128
-scoreboard players set !twofiftysix math 256
-scoreboard players set !fivetwelve math 512
-scoreboard players set !16k math 16384
-scoreboard players set !32k math 32768
+scoreboard players set !-1 math -1
+scoreboard players set !0 math 0
+scoreboard players set !1 math 1
+scoreboard players set !2 math 2
+scoreboard players set !4 math 4
+scoreboard players set !8 math 8
+scoreboard players set !16 math 16
+scoreboard players set !64 math 64
+scoreboard players set !128 math 128
+scoreboard players set !255 math 255
+scoreboard players set !256 math 256
+scoreboard players set !512 math 512
+scoreboard players set !16384 math 16384
+scoreboard players set !32768 math 32768
 
 # some conversion tables
 function nes:util/hexmatchtables

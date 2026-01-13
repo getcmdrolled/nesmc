@@ -8,7 +8,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -21,7 +21,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -34,7 +34,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -47,7 +47,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -60,7 +60,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -73,7 +73,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -86,7 +86,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -99,7 +99,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -112,7 +112,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -125,7 +125,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -138,7 +138,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -151,7 +151,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -164,7 +164,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -177,7 +177,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -190,7 +190,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
@@ -203,7 +203,7 @@ scoreboard players operation !bitwise5 math = !bitwise1 math
 scoreboard players operation !bitwise4 math %= !bitwise3 math
 scoreboard players operation !bitwise5 math %= !bitwise3 math
 scoreboard players operation !bitwise6 math = !bitwise3 math
-scoreboard players operation !bitwise6 math /= !two math
+scoreboard players operation !bitwise6 math /= !2 math
 execute if score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute if score !bitwise4 math = !bitwise6 math unless score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math
 execute unless score !bitwise4 math = !bitwise6 math if score !bitwise5 math = !bitwise6 math run scoreboard players operation !bitwise2 math += !bitwise6 math

@@ -24,7 +24,7 @@ execute if data storage nes:cpu {cpu_temp3:0} store result storage nes:cpu statu
 
 # shift (cut off not necessary)
 execute store result score !cpu_temp math run data get storage nes:cpu cpu_temp2
-execute store result storage nes:cpu cpu_temp2 int 1 run scoreboard players operation !cpu_temp math /= !two math
+execute store result storage nes:cpu cpu_temp2 int 1 run scoreboard players operation !cpu_temp math /= !2 math
 
 # update flags
 data modify storage nes:cpu flag_comp set from storage nes:cpu cpu_temp2

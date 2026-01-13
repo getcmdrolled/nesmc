@@ -29,7 +29,7 @@ data modify storage nes:global arg1 set from storage nes:cartridge control2
 data modify storage nes:global arg2 set value 0b11110000
 execute store result score !cartridge_temp2 math run function nes:util/bitwise/and
 
-scoreboard players operation !cartridge_temp math /= !sixteen math
+scoreboard players operation !cartridge_temp math /= !16 math
 execute store result storage nes:cartridge mapper int 1 run scoreboard players operation !cartridge_temp math += !cartridge_temp2 math
 
 # get mirroring data
@@ -41,13 +41,13 @@ execute store result storage nes:cartridge mirroring int 1 run function nes:util
 data modify storage nes:global arg1 set from storage nes:cartridge control1
 data modify storage nes:global arg2 set value 0b1000
 execute store result score !cartridge_temp math run function nes:util/bitwise/and
-execute store result storage nes:cartridge fourscreen int 1 run scoreboard players operation !cartridge_temp math /= !eight math
+execute store result storage nes:cartridge fourscreen int 1 run scoreboard players operation !cartridge_temp math /= !8 math
 
 # get trainer
 data modify storage nes:global arg1 set from storage nes:cartridge control1
 data modify storage nes:global arg2 set value 0b0100
 execute store result score !cartridge_temp math run function nes:util/bitwise/and
-execute store result storage nes:cartridge trainer int 1 run scoreboard players operation !cartridge_temp math /= !four math
+execute store result storage nes:cartridge trainer int 1 run scoreboard players operation !cartridge_temp math /= !4 math
 
 # convert rom banks to bytes
 execute store result storage nes:cartridge prg_rom_bytes int 16384 run data get storage nes:cartridge prg_rom_banks
@@ -58,7 +58,7 @@ tellraw @a [{"text":"cartridge data! \nmapper: ","color":"aqua"}, {storage:"nes:
 
 # calculate prg rom start
 scoreboard players set !cartridge_temp math 16
-execute if data storage nes:cartridge {trainer:1} run scoreboard players operation !cartridge_temp math += !fivetwelve math
+execute if data storage nes:cartridge {trainer:1} run scoreboard players operation !cartridge_temp math += !512 math
 execute store result storage nes:cartridge prg_rom_start int 1 run scoreboard players get !cartridge_temp math
 
 # calculate vrom start

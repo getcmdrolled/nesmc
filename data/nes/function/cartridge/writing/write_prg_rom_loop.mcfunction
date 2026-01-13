@@ -5,8 +5,8 @@ execute if score !prg_idx math >= !prg_rom_size math run return 0
 $data modify storage nes:cpu program append from storage nes:cartridge raw[$(raw_idx)]
 
 # increment both the ram index and program index
-execute store result storage nes:cartridge prg_idx int 1 run scoreboard players operation !prg_idx math += !one math
-execute store result storage nes:cartridge raw_idx int 1 run scoreboard players operation !raw_idx math += !one math
+execute store result storage nes:cartridge prg_idx int 1 run scoreboard players operation !prg_idx math += !1 math
+execute store result storage nes:cartridge raw_idx int 1 run scoreboard players operation !raw_idx math += !1 math
 
 # continue loop
 function nes:cartridge/writing/write_prg_rom_loop with storage nes:cartridge

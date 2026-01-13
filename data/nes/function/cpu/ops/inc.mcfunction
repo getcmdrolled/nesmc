@@ -6,10 +6,10 @@ execute if data storage nes:cpu {op:0xFE} store result storage nes:bus bus_idx i
 
 # read mem then increment
 execute store result score !cpu_temp math run function nes:bus/mem_read with storage nes:bus
-scoreboard players operation !cpu_temp math += !one math
+scoreboard players operation !cpu_temp math += !1 math
 
 # wrap register if it goes past 0xff
-execute if score !cpu_temp math = !twofiftysix math run scoreboard players set !cpu_temp math 0
+execute if score !cpu_temp math = !256 math run scoreboard players set !cpu_temp math 0
 
 # store and write the new ram value
 execute store result storage nes:bus arg1 int 1 run scoreboard players get !cpu_temp math

@@ -13,8 +13,8 @@ execute store result storage nes:cpu cpu_temp int 1 run scoreboard players opera
 # convert *scoreboards* to signed for simpler carry flag logic (also revert cpu_temp back)
 scoreboard players operation !cpu_temp math += !cpu_temp2 math
 
-execute if score !cpu_temp math matches 128.. run scoreboard players operation !cpu_temp math -= !twofiftysix math
-execute if score !cpu_temp2 math matches 128.. run scoreboard players operation !cpu_temp2 math -= !twofiftysix math
+execute if score !cpu_temp math matches 128.. run scoreboard players operation !cpu_temp math -= !256 math
+execute if score !cpu_temp2 math matches 128.. run scoreboard players operation !cpu_temp2 math -= !256 math
 
 # carry flag logic
 data modify storage nes:global arg1 set from storage nes:cpu status

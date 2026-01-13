@@ -22,7 +22,7 @@ data modify storage nes:global arg1 set from storage nes:cpu status
 data modify storage nes:global arg2 set value 1
 execute store result score !cpu_temp2 math run function nes:util/bitwise/and
 
-scoreboard players operation !cpu_temp3 math = !one math
+scoreboard players operation !cpu_temp3 math = !1 math
 scoreboard players operation !cpu_temp3 math -= !cpu_temp2 math
 
 # subtract 1 - carry from the difference
@@ -30,8 +30,8 @@ scoreboard players operation !cpu_temp math += !cpu_temp3 math
 
 # clamp value between 0..255 (keeping old value for flags)
 scoreboard players operation !cpu_temp2 math = !cpu_temp math
-execute if score !cpu_temp math matches 256.. run scoreboard players operation !cpu_temp2 math -= !twofiftysix math
-execute if score !cpu_temp math matches ..-1 run scoreboard players operation !cpu_temp2 math += !twofiftysix math
+execute if score !cpu_temp math matches 256.. run scoreboard players operation !cpu_temp2 math -= !256 math
+execute if score !cpu_temp math matches ..-1 run scoreboard players operation !cpu_temp2 math += !256 math
 
 # store clamped value into register a
 execute store result storage nes:cpu register_a int 1 run scoreboard players get !cpu_temp2 math
@@ -64,5 +64,5 @@ data modify storage nes:global arg2 set value 0x80
 execute store result score !cpu_temp2 math run function nes:util/bitwise/and
 
 data modify storage nes:global arg1 set from storage nes:cpu status
-execute store result storage nes:global arg2 int 1 run scoreboard players operation !cpu_temp2 math *= !sixtyfour math
+execute store result storage nes:global arg2 int 1 run scoreboard players operation !cpu_temp2 math *= !64 math
 execute store result storage nes:cpu status int 1 run function nes:util/bitwise/or

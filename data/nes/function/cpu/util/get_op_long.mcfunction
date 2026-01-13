@@ -4,7 +4,7 @@ execute store result storage nes:cpu op_temp int 1 run function nes:bus/mem_read
 
 # add 2 to cpu pc
 execute store result score !cpu_pc math run data get storage nes:cpu pc
-execute store result storage nes:cpu pc int 1 run scoreboard players operation !cpu_pc math += !two math
+execute store result storage nes:cpu pc int 1 run scoreboard players operation !cpu_pc math += !2 math
 
 # return the temp value
 return run data get storage nes:cpu op_temp

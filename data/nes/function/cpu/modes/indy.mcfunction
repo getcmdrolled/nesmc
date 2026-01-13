@@ -3,10 +3,10 @@ execute store result storage nes:bus bus_idx int 1 store result score !addr_temp
 
 # return the mem at that location
 execute store result score !ram_low math run function nes:bus/mem_read with storage nes:bus
-scoreboard players operation !addr_temp math += !one math
-execute store result storage nes:bus bus_idx int 1 run scoreboard players operation !addr_temp math %= !twofiftysix math
+scoreboard players operation !addr_temp math += !1 math
+execute store result storage nes:bus bus_idx int 1 run scoreboard players operation !addr_temp math %= !256 math
 execute store result score !ram_high math run function nes:bus/mem_read with storage nes:bus
-scoreboard players operation !ram_high math *= !twofiftysix math
+scoreboard players operation !ram_high math *= !256 math
 scoreboard players operation !ram_high math += !ram_low math
 
 # get y then add the argument and y together also return
