@@ -1,3 +1,3 @@
-data modify storage nes:global arg1 set from storage nes:cpu status
-data modify storage nes:global arg2 set value 0b00000100
-execute store result storage nes:cpu status int 1 run function nes:util/bitwise/or
+# delay i register
+data modify storage nes:cpu delayed_i set value 4
+scoreboard players set !cpu_delayed_i math 2

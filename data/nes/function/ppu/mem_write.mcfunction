@@ -13,7 +13,7 @@ execute if score !ppu_addr math matches 8196 store result score !ppu_ram_temp ma
 execute if score !ppu_addr math matches 8196 store result storage nes:ppu oam_addr int 1 run scoreboard players operation !ppu_ram_temp math += !one math
 
 # writable registers
-execute if score !ppu_addr math matches 8192 run return run data modify storage nes:ppu ctrl_reg set from storage nes:ppu arg1
+execute if score !ppu_addr math matches 8192 run return run function nes:ppu/register/ctrl_update
 execute if score !ppu_addr math matches 8193 run return run data modify storage nes:ppu mask_reg set from storage nes:ppu arg1
 execute if score !ppu_addr math matches 8195 run return run data modify storage nes:ppu oam_addr set from storage nes:ppu arg1
 execute if score !ppu_addr math matches 8196 run return run data modify storage nes:ppu oam_data set from storage nes:ppu arg1

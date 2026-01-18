@@ -7,11 +7,14 @@ function nes:cpu/util/match_op
 # get cycle count (it uses macros very sad)
 function nes:cpu/util/cycles with storage nes:cpu
 
-# do delayed i register from plp
-execute if score !cpu_delayed_i math matches 2 run scoreboard players operation !cpu_delayed_i math -= !1 math
+# sample interrupts
+function nes:cpu/util/sample_interrupts
+
+# do delayed i register from plp, cli, sei
 execute if score !cpu_delayed_i math matches 1 run data modify storage nes:global arg1 set from storage nes:cpu delayed_i
 execute if score !cpu_delayed_i math matches 1 run data modify storage nes:global arg2 set from storage nes:cpu status
 execute if score !cpu_delayed_i math matches 1 store result storage nes:cpu status int 1 run function nes:util/bitwise/or
 execute if score !cpu_delayed_i math matches 1 run scoreboard players operation !cpu_delayed_i math -= !1 math
+execute if score !cpu_delayed_i math matches 2 run scoreboard players operation !cpu_delayed_i math -= !1 math
 
 execute if data storage nes:cpu {debug:1} run function nes:cpu/logging/loggerp2
