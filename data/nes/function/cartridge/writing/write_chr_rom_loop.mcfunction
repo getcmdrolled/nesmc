@@ -1,5 +1,5 @@
 # cancel if prg index >= prg size
-execute if score !chr_idx math >= !vrom_size math run return 0
+execute if score !chr_idx math >= !chr_size math run return 0
 
 # add from raw to program
 $data modify storage nes:ppu chr_rom append from storage nes:cartridge raw[$(raw_idx)]

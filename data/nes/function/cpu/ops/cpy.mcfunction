@@ -4,7 +4,7 @@ execute if data storage nes:cpu {op:0xC4} store result storage nes:bus bus_idx i
 execute if data storage nes:cpu {op:0xCC} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/abs
 
 # set temp values from register a and mem
-execute store result score !cpu_temp math run data get storage nes:cpu register_y
+execute store result score !cpu_temp math run data get storage nes:cpu y_reg
 execute store result score !cpu_temp2 math run function nes:bus/mem_read with storage nes:bus
 
 # add

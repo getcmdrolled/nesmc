@@ -10,5 +10,5 @@ scoreboard players operation !ram_high math *= !256 math
 scoreboard players operation !ram_high math += !ram_low math
 
 # get y then add the argument and y together also return
-execute store result score !addr_temp math run data get storage nes:cpu register_y
+execute store result score !addr_temp math run data get storage nes:cpu y_reg
 return run scoreboard players operation !ram_high math += !addr_temp math

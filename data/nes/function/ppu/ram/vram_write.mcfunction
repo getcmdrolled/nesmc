@@ -1,0 +1,1 @@
+$data modify storage nes:ppu vram[$(mirror_addr)] set from storage nes:ppu arg1

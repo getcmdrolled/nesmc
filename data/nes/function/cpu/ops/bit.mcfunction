@@ -4,7 +4,7 @@ execute if data storage nes:cpu {op:0x2C} store result storage nes:bus bus_idx i
 
 # set temp values from register a and mem
 execute store result storage nes:global arg1 int 1 run function nes:bus/mem_read with storage nes:bus
-execute store result storage nes:global arg2 int 1 run data get storage nes:cpu register_a
+execute store result storage nes:global arg2 int 1 run data get storage nes:cpu a_reg
 
 # AND
 execute store result storage nes:cpu cpu_temp int 1 run function nes:util/bitwise/and

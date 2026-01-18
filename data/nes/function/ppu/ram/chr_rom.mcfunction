@@ -1,0 +1,1 @@
+data modify storage nes:ppu mirror_addr set from storage nes:ppu ppu_idx

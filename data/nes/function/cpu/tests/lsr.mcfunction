@@ -6,5 +6,5 @@ function nes:cpu/run_test
 function nes:cpu/util/run_until_brk
 
 # check values
-execute if data storage nes:cpu {register_a:34} run tellraw @a {"text":"Test lsr passed!","color":"green"}
-execute unless data storage nes:cpu {register_a:34} run tellraw @a [{"text":"Test lsr failed: cpu register a is ","color":"red"},{storage:"nes:cpu",nbt:"register_a","color":"red"},{"text":" instead of 34.","color":"red"}]
+execute if data storage nes:cpu {a_reg:34} run tellraw @a {"text":"Test lsr passed!","color":"green"}
+execute unless data storage nes:cpu {a_reg:34} run tellraw @a [{"text":"Test lsr failed: cpu register a is ","color":"red"},{storage:"nes:cpu",nbt:"a_reg","color":"red"},{"text":" instead of 34.","color":"red"}]

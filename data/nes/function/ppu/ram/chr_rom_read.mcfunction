@@ -1,0 +1,1 @@
+$return run data get storage nes:ppu chr_rom[$(mirror_addr)]

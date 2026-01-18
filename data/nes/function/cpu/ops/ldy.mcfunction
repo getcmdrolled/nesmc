@@ -6,8 +6,8 @@ execute if data storage nes:cpu {op:0xAC} store result storage nes:bus bus_idx i
 execute if data storage nes:cpu {op:0xBC} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/absx
 
 # set register y to mem at index
-execute store result storage nes:cpu register_y int 1 run function nes:bus/mem_read with storage nes:bus
+execute store result storage nes:cpu y_reg int 1 run function nes:bus/mem_read with storage nes:bus
 
 # update flags
-data modify storage nes:cpu flag_comp set from storage nes:cpu register_y
+data modify storage nes:cpu flag_comp set from storage nes:cpu y_reg
 function nes:cpu/util/update_zn

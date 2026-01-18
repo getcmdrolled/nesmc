@@ -10,11 +10,11 @@ execute if data storage nes:cpu {op:0x11} store result storage nes:bus bus_idx i
 
 # set args based on register a and mem
 execute store result storage nes:global arg1 int 1 run function nes:bus/mem_read with storage nes:bus
-data modify storage nes:global arg2 set from storage nes:cpu register_a
+data modify storage nes:global arg2 set from storage nes:cpu a_reg
 
 # bitwise OR into register a
-execute store result storage nes:cpu register_a int 1 run function nes:util/bitwise/or
+execute store result storage nes:cpu a_reg int 1 run function nes:util/bitwise/or
 
 # update flags
-data modify storage nes:cpu flag_comp set from storage nes:cpu register_a
+data modify storage nes:cpu flag_comp set from storage nes:cpu a_reg
 function nes:cpu/util/update_zn

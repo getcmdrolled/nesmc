@@ -1,1 +1,0 @@
-$return run data get storage nes:bus cpu_vram[$(mirror_addr)]

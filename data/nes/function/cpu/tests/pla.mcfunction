@@ -12,5 +12,5 @@ data modify storage nes:cpu sp set value 254
 function nes:cpu/util/run_until_brk
 
 # check values
-execute if data storage nes:cpu {register_a:67} run tellraw @a {"text":"Test pla passed!","color":"green"}
-execute unless data storage nes:cpu {register_a:67} run tellraw @a [{"text":"Test pla failed: register a is ","color":"red"},{storage:"nes:cpu",nbt:"register_a","color":"red"},{"text":" instead of 67.","color":"red"}]
+execute if data storage nes:cpu {a_reg:67} run tellraw @a {"text":"Test pla passed!","color":"green"}
+execute unless data storage nes:cpu {a_reg:67} run tellraw @a [{"text":"Test pla failed: register a is ","color":"red"},{storage:"nes:cpu",nbt:"a_reg","color":"red"},{"text":" instead of 67.","color":"red"}]

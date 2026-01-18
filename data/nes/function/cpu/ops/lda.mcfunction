@@ -9,8 +9,8 @@ execute if data storage nes:cpu {op:0xA1} store result storage nes:bus bus_idx i
 execute if data storage nes:cpu {op:0xB1} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/indy
 
 # set register a to mem at index
-execute store result storage nes:cpu register_a int 1 run function nes:bus/mem_read with storage nes:bus
+execute store result storage nes:cpu a_reg int 1 run function nes:bus/mem_read with storage nes:bus
 
 # update flags
-data modify storage nes:cpu flag_comp set from storage nes:cpu register_a
+data modify storage nes:cpu flag_comp set from storage nes:cpu a_reg
 function nes:cpu/util/update_zn

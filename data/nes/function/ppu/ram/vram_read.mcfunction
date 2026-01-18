@@ -1,0 +1,1 @@
+$return run data get storage nes:ppu vram[$(mirror_addr)]

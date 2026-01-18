@@ -9,8 +9,8 @@ function nes:cpu/util/run_until_brk
 data modify storage nes:cpu test_pass set value true
 
 # check values
-execute unless data storage nes:cpu {register_a:67} run tellraw @a [{"text":"Test sbc failed: cpu register a is ","color":"red"},{storage:"nes:cpu",nbt:"register_a","color":"red"},{"text":" instead of 67.","color":"red"}]
-execute unless data storage nes:cpu {register_a:67} run data modify storage nes:cpu test_pass set value false
+execute unless data storage nes:cpu {a_reg:67} run tellraw @a [{"text":"Test sbc failed: cpu register a is ","color":"red"},{storage:"nes:cpu",nbt:"a_reg","color":"red"},{"text":" instead of 67.","color":"red"}]
+execute unless data storage nes:cpu {a_reg:67} run data modify storage nes:cpu test_pass set value false
 
 data modify storage nes:global arg1 set from storage nes:cpu status
 data modify storage nes:global arg2 set value 0b00000001

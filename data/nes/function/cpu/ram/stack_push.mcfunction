@@ -6,4 +6,4 @@ function nes:bus/mem_write with storage nes:bus
 # decrement sp
 execute store result score !ram_temp math run data get storage nes:cpu sp
 scoreboard players operation !ram_temp math -= !1 math
-execute store result storage nes:cpu sp int 1 run scoreboard players operation !ram_temp math > !0 math
+execute store result storage nes:cpu sp int 1 run scoreboard players operation !ram_temp math %= !256 math

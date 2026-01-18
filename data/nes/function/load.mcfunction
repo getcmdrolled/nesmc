@@ -18,9 +18,11 @@ scoreboard players set !8 math 8
 scoreboard players set !16 math 16
 scoreboard players set !64 math 64
 scoreboard players set !128 math 128
-scoreboard players set !255 math 255
 scoreboard players set !256 math 256
 scoreboard players set !512 math 512
+scoreboard players set !1024 math 1024
+scoreboard players set !2048 math 2048
+scoreboard players set !8192 math 8192
 scoreboard players set !16384 math 16384
 scoreboard players set !32768 math 32768
 

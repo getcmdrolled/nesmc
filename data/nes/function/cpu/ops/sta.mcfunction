@@ -8,5 +8,5 @@ execute if data storage nes:cpu {op:0x81} store result storage nes:bus bus_idx i
 execute if data storage nes:cpu {op:0x91} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/indy
 
 # set ram to register a
-data modify storage nes:bus arg1 set from storage nes:cpu register_a
+data modify storage nes:bus arg1 set from storage nes:cpu a_reg
 function nes:bus/mem_write with storage nes:bus

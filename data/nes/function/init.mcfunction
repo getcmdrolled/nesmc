@@ -1,3 +1,3 @@
 function nes:cartridge/load_rom
-function nes:bus/init
+function nes:ppu/init
 function nes:cpu/init
