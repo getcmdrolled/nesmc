@@ -1,6 +1,6 @@
 # set and load program (SEC is used because sbc treats carry inversely)
 data modify storage nes:cpu program set value [0xA9, 69, 0x38, 0xE9, 2, 0x00]
-function nes:cpu/run_test
+function nes:cpu/test_init
 
 # run
 function nes:cpu/util/run_until_brk

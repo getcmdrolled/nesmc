@@ -1,6 +1,6 @@
 # set and load program
 data modify storage nes:cpu program set value [0xB1, 67, 0x00]
-function nes:cpu/run_test
+function nes:cpu/test_init
 
 # preset values
 data modify storage nes:bus bus_idx set value 67

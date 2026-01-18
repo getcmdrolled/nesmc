@@ -1,6 +1,6 @@
 # set and load program
 data modify storage nes:cpu program set value [0xA9, 167, 0x85, 69, 0xA9, 0, 0x24, 69, 0x00]
-function nes:cpu/run_test
+function nes:cpu/test_init
 
 # run
 function nes:cpu/util/run_until_brk

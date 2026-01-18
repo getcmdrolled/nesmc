@@ -25,4 +25,8 @@ data modify storage nes:ppu scroll_pos set value 0
 data modify storage nes:ppu idk_wtf_this_register_is_rename_later_pls set value 0
 data modify storage nes:ppu x_pos set value 0
 
+# counters
+data modify storage nes:ppu cycles set value 0
+data modify storage nes:ppu scanline set value 0
+
 # chr rom and mirroring data are loaded from cartridge, so they don't need to be set here

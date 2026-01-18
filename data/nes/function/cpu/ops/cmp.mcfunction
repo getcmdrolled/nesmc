@@ -31,3 +31,6 @@ execute unless score !cpu_temp math >= !cpu_temp2 math store result storage nes:
 # update zn flags
 data modify storage nes:cpu flag_comp set from storage nes:cpu cpu_temp
 function nes:cpu/util/update_zn
+
+# increment cycle count if page crossed
+execute if data storage nes:cpu {page_cross:1} run function nes:cpu/util/cycle_inc

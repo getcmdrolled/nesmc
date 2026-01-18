@@ -1,6 +1,6 @@
 # set and load program
 data modify storage nes:cpu program set value [0xE8, 0xE8, 0x00]
-function nes:cpu/run_test
+function nes:cpu/test_init
 
 # set additional starting value
 data modify storage nes:cpu x_reg set value 0xff

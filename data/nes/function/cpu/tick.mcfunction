@@ -4,6 +4,9 @@ execute if data storage nes:cpu {debug:1} run function nes:cpu/logging/loggerp1
 execute store result storage nes:cpu op int 1 run function nes:cpu/util/get_op
 function nes:cpu/util/match_op
 
+# get cycle count (it uses macros very sad)
+function nes:cpu/util/cycles with storage nes:cpu
+
 # do delayed i register from plp
 execute if score !cpu_delayed_i math matches 2 run scoreboard players operation !cpu_delayed_i math -= !1 math
 execute if score !cpu_delayed_i math matches 1 run data modify storage nes:global arg1 set from storage nes:cpu delayed_i

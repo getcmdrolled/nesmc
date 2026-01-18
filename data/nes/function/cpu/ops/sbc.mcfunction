@@ -66,3 +66,6 @@ execute store result score !cpu_temp2 math run function nes:util/bitwise/and
 data modify storage nes:global arg1 set from storage nes:cpu status
 execute store result storage nes:global arg2 int 1 run scoreboard players operation !cpu_temp2 math *= !64 math
 execute store result storage nes:cpu status int 1 run function nes:util/bitwise/or
+
+# increment cycle count if page crossed
+execute if data storage nes:cpu {page_cross:1} run function nes:cpu/util/cycle_inc

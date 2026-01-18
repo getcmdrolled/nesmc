@@ -14,4 +14,8 @@ data modify storage nes:cpu testing set value 0
 # set pc directly to 0x8000
 data modify storage nes:cpu pc set value 0x8000
 
+# cycle count
+data modify storage nes:cpu cycles set value 0
+data modify storage nes:cpu last_cycles set value 0
+
 # program rom is loaded from cartridge, so it doesn't need to be set here

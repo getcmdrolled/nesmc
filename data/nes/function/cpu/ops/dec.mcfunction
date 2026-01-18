@@ -9,7 +9,7 @@ execute store result score !cpu_temp math run function nes:bus/mem_read with sto
 scoreboard players operation !cpu_temp math -= !1 math
 
 # wrap register if it goes below 0
-execute if score !cpu_temp math = !-1 math run scoreboard players set !cpu_temp math 255
+execute if score !cpu_temp math matches -1 run scoreboard players set !cpu_temp math 255
 
 # store and write the new ram value
 execute store result storage nes:bus arg1 int 1 run scoreboard players get !cpu_temp math
