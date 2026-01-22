@@ -1,0 +1,8 @@
+execute if score !ppu_addr math matches 8192 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed read to write only address (control register)","color":"white"}]
+execute if score !ppu_addr math matches 8193 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed read to write only address (mask register)","color":"white"}]
+execute if score !ppu_addr math matches 8194 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Read status register","color":"white"}]
+execute if score !ppu_addr math matches 8195 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed read to write only address (oam addr register)","color":"white"}]
+execute if score !ppu_addr math matches 8196 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Read OAM data at addr ","color":"white"},{"nbt":"oam_addr","storage":"nes:ppu","color":"aqua"}]
+execute if score !ppu_addr math matches 8197 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed read to write only address (scroll register)","color":"white"}]
+execute if score !ppu_addr math matches 8198 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed read to write only address (ppu addr register)","color":"white"}]
+execute if score !ppu_addr math matches 8199 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Read ppu data at addr","color":"white"},{"nbt":"addr_reg","storage":"nes:ppu","color":"aqua"}]

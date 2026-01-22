@@ -55,13 +55,15 @@ data modify storage nes:global arg1 set from storage nes:cpu cpu_temp
 data modify storage nes:global arg2 set from storage nes:cpu cpu_temp2
 execute store result storage nes:global arg1 int 1 run function nes:util/bitwise/and
 
-# store overflow flag
 data modify storage nes:global arg2 set value 0x80
 execute store result score !cpu_temp2 math run function nes:util/bitwise/and
 
+# store overflow flag
 data modify storage nes:global arg1 set from storage nes:cpu status
-execute store result storage nes:global arg2 int 1 run scoreboard players operation !cpu_temp2 math *= !64 math
-execute store result storage nes:cpu status int 1 run function nes:util/bitwise/or
+execute if score !cpu_temp2 math matches 128 run data modify storage nes:global arg2 set value 0b01000000
+execute if score !cpu_temp2 math matches 128 store result storage nes:cpu status int 1 run function nes:util/bitwise/or
+execute unless score !cpu_temp2 math matches 128 run data modify storage nes:global arg2 set value 0b10111111
+execute unless score !cpu_temp2 math matches 128 store result storage nes:cpu status int 1 run function nes:util/bitwise/and
 
 # increment cycle count if page crossed
 execute if data storage nes:cpu {page_cross:1} run function nes:cpu/util/cycle_inc

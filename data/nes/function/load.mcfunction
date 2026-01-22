@@ -4,8 +4,8 @@ gamerule doFireTick false
 gamerule doImmediateRespawn true
 gamerule locatorBar false
 gamerule keepInventory true
-gamerule maxCommandChainLength 8388608
-gamerule maxCommandForkCount 8388608
+gamerule maxCommandChainLength 268435456
+gamerule maxCommandForkCount 268435456
 
 # global math objective, practically the only thing used
 scoreboard objectives add math dummy
@@ -16,6 +16,7 @@ scoreboard players set !3 math 3
 scoreboard players set !4 math 4
 scoreboard players set !8 math 8
 scoreboard players set !16 math 16
+scoreboard players set !32 math 32
 scoreboard players set !64 math 64
 scoreboard players set !128 math 128
 scoreboard players set !256 math 256
@@ -23,7 +24,9 @@ scoreboard players set !341 math 341
 scoreboard players set !512 math 512
 scoreboard players set !1024 math 1024
 scoreboard players set !2048 math 2048
+scoreboard players set !4096 math 4096
 scoreboard players set !8192 math 8192
+scoreboard players set !16128 math 16128
 scoreboard players set !16384 math 16384
 scoreboard players set !32768 math 32768
 scoreboard players set !65536 math 65536
@@ -33,14 +36,16 @@ function nes:util/hexmatchtables
 function nes:util/opmatchtables
 
 # debug mode (logging)
-data modify storage nes:cpu debug set value 0
+data modify storage nes:global debug set value 0
 
 # run nes logic
 function nes:cpu/run_tests
 
 # get raw rom
-function nes:cartridge/roms/nestest
+function nes:cartridge/roms/alter_ego
 # run rom
-function nes:cpu/init
+function nes:init
+# nes-test auto mode (force pc to 0xC000)
+# data modify storage nes:cpu pc set value 0xC000
 
 tellraw @a { "color": "#FF88FF", "text": "The LegitiNES is Load"}

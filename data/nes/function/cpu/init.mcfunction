@@ -11,8 +11,8 @@ data modify storage nes:cpu ram set value [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 # additional testing flag, ignores brk
 data modify storage nes:cpu testing set value 0
 
-# set pc directly to 0x8000
-data modify storage nes:cpu pc set value 0x8000
+# set pc indirectly to reset vector
+function nes:cpu/util/set_pc
 
 # cycle count
 data modify storage nes:cpu cycles set value 0

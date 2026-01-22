@@ -8,3 +8,5 @@ execute if score !ppu_reg_temp math matches 0 run scoreboard players set !ppu_re
 
 execute store result score !ppu_reg_temp2 math run data get storage nes:ppu addr_reg
 execute store result storage nes:ppu addr_reg int 1 run scoreboard players operation !ppu_reg_temp2 math += !ppu_reg_temp math
+
+execute if score !ppu_reg_temp2 math >= !16384 math store result storage nes:ppu addr_reg int 1 run scoreboard players operation !ppu_reg_temp2 math %= !16384 math

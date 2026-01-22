@@ -1,1 +1,10 @@
 function nes:cpu/tick
+function nes:cpu/tick
+function nes:cpu/tick
+function nes:cpu/tick
+function nes:cpu/tick
+function nes:cpu/tick
+function nes:cpu/tick
+function nes:cpu/tick
+function nes:cpu/tick
+function nes:cpu/tick

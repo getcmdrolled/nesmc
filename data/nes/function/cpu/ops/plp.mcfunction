@@ -1,5 +1,5 @@
 # pull status from stack
-execute store result storage nes:cpu temp1 int 1 run function nes:cpu/ram/stack_pull
+execute store result storage nes:cpu temp1 int 1 run function nes:bus/stack_pull
 data modify storage nes:global arg1 set from storage nes:cpu temp1
 
 # ignore b flag and extra bit (i register is delayed)
@@ -15,4 +15,4 @@ execute store result storage nes:cpu status int 1 run function nes:util/bitwise/
 data modify storage nes:global arg1 set from storage nes:cpu temp1
 data modify storage nes:global arg2 set value 0b00000100
 execute store result storage nes:cpu delayed_i int 1 run function nes:util/bitwise/and
-scoreboard players set !cpu_delayed_i math 2
+scoreboard players set !cpu_delayed_i math 1

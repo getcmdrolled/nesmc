@@ -1,3 +1,3 @@
 # push register a to stack
 data modify storage nes:bus arg1 set from storage nes:cpu a_reg
-function nes:cpu/ram/stack_push
+function nes:bus/stack_push

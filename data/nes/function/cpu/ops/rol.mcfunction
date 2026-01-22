@@ -14,12 +14,11 @@ execute if data storage nes:cpu {cpu_temp:0} store result storage nes:cpu cpu_te
 # set temp status carry to bit 7 before shifting
 data modify storage nes:global arg1 set from storage nes:cpu cpu_temp2
 data modify storage nes:global arg2 set value 0b10000000
-execute store result score !cpu_temp math run function nes:util/bitwise/and
-execute store result storage nes:cpu cpu_temp3 int 1 run scoreboard players operation !cpu_temp math /= !128 math
+execute store result storage nes:cpu cpu_temp3 int 1 run function nes:util/bitwise/and
 
 data modify storage nes:global arg1 set from storage nes:cpu status
-execute if data storage nes:cpu {cpu_temp3:1} run data modify storage nes:global arg2 set value 0b00000001
-execute if data storage nes:cpu {cpu_temp3:1} store result storage nes:cpu cpu_temp3 int 1 run function nes:util/bitwise/or
+execute if data storage nes:cpu {cpu_temp3:128} run data modify storage nes:global arg2 set value 0b00000001
+execute if data storage nes:cpu {cpu_temp3:128} store result storage nes:cpu cpu_temp3 int 1 run function nes:util/bitwise/or
 execute if data storage nes:cpu {cpu_temp3:0} run data modify storage nes:global arg2 set value 0b11111110
 execute if data storage nes:cpu {cpu_temp3:0} store result storage nes:cpu cpu_temp3 int 1 run function nes:util/bitwise/and
 

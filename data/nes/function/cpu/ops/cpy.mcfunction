@@ -7,21 +7,15 @@ execute if data storage nes:cpu {op:0xCC} store result storage nes:bus bus_idx i
 execute store result score !cpu_temp math run data get storage nes:cpu y_reg
 execute store result score !cpu_temp2 math run function nes:bus/mem_read with storage nes:bus
 
-# add
+# sub
 execute store result storage nes:cpu cpu_temp int 1 run scoreboard players operation !cpu_temp math -= !cpu_temp2 math
-
-# convert *scoreboards* to signed for simpler carry flag logic (also revert cpu_temp back)
-scoreboard players operation !cpu_temp math += !cpu_temp2 math
-
-execute if score !cpu_temp math matches 128.. run scoreboard players operation !cpu_temp math -= !256 math
-execute if score !cpu_temp2 math matches 128.. run scoreboard players operation !cpu_temp2 math -= !256 math
 
 # carry flag logic
 data modify storage nes:global arg1 set from storage nes:cpu status
-execute if score !cpu_temp math >= !cpu_temp2 math run data modify storage nes:global arg2 set value 1
-execute if score !cpu_temp math >= !cpu_temp2 math store result storage nes:cpu status int 1 run function nes:util/bitwise/or
-execute unless score !cpu_temp math >= !cpu_temp2 math run data modify storage nes:global arg2 set value 0b11111110
-execute unless score !cpu_temp math >= !cpu_temp2 math store result storage nes:cpu status int 1 run function nes:util/bitwise/and
+execute if score !cpu_temp math >= !0 math run data modify storage nes:global arg2 set value 1
+execute if score !cpu_temp math >= !0 math store result storage nes:cpu status int 1 run function nes:util/bitwise/or
+execute unless score !cpu_temp math >= !0 math run data modify storage nes:global arg2 set value 0b11111110
+execute unless score !cpu_temp math >= !0 math store result storage nes:cpu status int 1 run function nes:util/bitwise/and
 
 # update zn flags
 data modify storage nes:cpu flag_comp set from storage nes:cpu cpu_temp

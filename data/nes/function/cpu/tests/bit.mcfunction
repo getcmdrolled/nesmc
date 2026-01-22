@@ -24,8 +24,8 @@ execute unless data storage nes:cpu {test_comp:2} run data modify storage nes:cp
 data modify storage nes:global arg1 set from storage nes:cpu status
 data modify storage nes:global arg2 set value 0b10000000
 execute store result storage nes:cpu test_comp int 1 run function nes:util/bitwise/and
-execute unless data storage nes:cpu {test_comp:0} run tellraw @a {"text":"Test bit failed: negative flag is set.","color":"red"}
-execute unless data storage nes:cpu {test_comp:0} run data modify storage nes:cpu test_pass set value false
+execute unless data storage nes:cpu {test_comp:128} run tellraw @a {"text":"Test bit failed: negative flag is not set.","color":"red"}
+execute unless data storage nes:cpu {test_comp:128} run data modify storage nes:cpu test_pass set value false
 
 # output yes :D
 execute if data storage nes:cpu {test_pass:true} run tellraw @a {"text":"Test bit passed!","color":"green"}

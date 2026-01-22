@@ -4,7 +4,7 @@ execute store result score !cpu_temp2 math run data get storage nes:cpu pc
 
 # get carry clear
 data modify storage nes:global arg1 set from storage nes:cpu status
-data modify storage nes:global arg2 set value 0b000000010
+data modify storage nes:global arg2 set value 0b00000010
 execute store result storage nes:cpu cpu_temp int 1 run function nes:util/bitwise/and
 
 # page crossing logic

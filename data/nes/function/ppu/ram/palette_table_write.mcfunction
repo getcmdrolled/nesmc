@@ -1,0 +1,1 @@
+$data modify storage nes:ppu palette_table[$(mirror_addr)] set from storage nes:ppu arg1

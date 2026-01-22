@@ -1,1 +1,1 @@
-data modify storage nes:cpu log_out append value "           "
+data modify storage nes:cpu log_out append value {"text":"             ","color":"dark_green"}

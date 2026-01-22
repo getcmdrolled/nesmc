@@ -1,0 +1,13 @@
+execute if score !ppu_addr math matches 8192 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to ctrl register.","color":"white"}]
+execute if score !ppu_addr math matches 8193 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to mask register.","color":"white"}]
+execute if score !ppu_addr math matches 8194 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed write to read only address (status register)","color":"white"}]
+execute if score !ppu_addr math matches 8195 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to OAM addr register.","color":"white"}]
+execute if score !ppu_addr math matches 8196 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to OAM at addr ","color":"white"},{"nbt":"oam_addr","storage":"nes:ppu","color":"aqua"}]
+
+execute if score !ppu_addr math matches 8197 if data storage nes:ppu {w_latch:0} run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to scroll register's high byte","color":"white"}]
+execute if score !ppu_addr math matches 8197 if data storage nes:ppu {w_latch:1} run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to scroll register's low byte","color":"white"}]
+
+execute if score !ppu_addr math matches 8198 if data storage nes:ppu {w_latch:0} run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to ppu addr register's high byte","color":"white"}]
+execute if score !ppu_addr math matches 8198 if data storage nes:ppu {w_latch:1} run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to ppu addr register's low byte","color":"white"}]
+
+execute if score !ppu_addr math matches 8199 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to ppu data at addr ","color":"white"},{"nbt":"addr_reg","storage":"nes:ppu","color":"aqua"}]

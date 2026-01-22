@@ -14,3 +14,7 @@ execute if score !cpu_temp math = !256 math run scoreboard players set !cpu_temp
 # store and write the new ram value
 execute store result storage nes:bus arg1 int 1 run scoreboard players get !cpu_temp math
 function nes:bus/mem_write with storage nes:bus
+
+# update flags
+data modify storage nes:cpu flag_comp set from storage nes:bus arg1
+function nes:cpu/util/update_zn

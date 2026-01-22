@@ -1,5 +1,9 @@
+# init screen
+function nes:ppu/screen/init
+
 # init tables and data
 data modify storage nes:ppu palette_table set value [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+data modify storage nes:ppu system_palette set value [8421504, 15782, 4784, 4456598, 10551390, 13041704, 12191232, 9180928, 6041344, 1066240, 346624, 18222, 16742, 0, 328965, 328965, 13092807, 30719, 2184703, 8534010, 15413173, 16722256, 16720384, 14037504, 12870144, 3506176, 364288, 35413, 39372, 2171169, 592137, 592137, 16777215, 1038335, 6923007, 13926655, 16729587, 16736651, 16746547, 16751634, 16432160, 10478350, 2879541, 848036, 392191, 6184542, 855309, 855309, 16777215, 10943743, 11791615, 14330859, 16754937, 16755635, 16765616, 16773030, 16775068, 14149781, 10939823, 10679002, 10092540, 14540253, 1118481, 1118481]
 data modify storage nes:ppu oam_data set value [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
 
 # init vram
@@ -14,7 +18,7 @@ data modify storage nes:ppu mask_reg set value 0
 data modify storage nes:ppu status_reg set value 0
 data modify storage nes:ppu oam_addr set value 0
 data modify storage nes:ppu oam_data set value 0
-data modify storage nes:ppu ppu_scroll set value 0
+data modify storage nes:ppu scroll_reg set value 0
 data modify storage nes:ppu ppu_addr set value 0
 data modify storage nes:ppu ppu_data set value 0
 data modify storage nes:ppu oam_dma set value 0
@@ -24,6 +28,7 @@ data modify storage nes:ppu w_latch set value 0
 data modify storage nes:ppu scroll_pos set value 0
 data modify storage nes:ppu idk_wtf_this_register_is_rename_later_pls set value 0
 data modify storage nes:ppu x_pos set value 0
+data modify storage nes:ppu data_buffer set value 0
 
 # counters
 data modify storage nes:ppu cycles set value 0

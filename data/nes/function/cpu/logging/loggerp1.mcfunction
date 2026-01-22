@@ -9,9 +9,13 @@ data modify storage nes:cpu log_y set from storage nes:cpu y_reg
 data modify storage nes:cpu log_status set from storage nes:cpu status
 data modify storage nes:cpu log_sp set from storage nes:cpu sp
 
+# cpu tag
+data modify storage nes:cpu log_out append value {"text":"[CPU] ","color":"gold"}
+
 # append pc
 data modify storage nes:cpu log_temp set from storage nes:cpu pc
 function nes:cpu/logging/temp_long_hex_match with storage nes:cpu
+data modify storage nes:cpu log_out append from storage nes:cpu log_out2
 
 # append two spaces
-data modify storage nes:cpu log_out append value "  "
+data modify storage nes:cpu log_out append value {"text":"  ","color":"white"}
