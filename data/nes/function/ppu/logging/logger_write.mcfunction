@@ -11,3 +11,4 @@ execute if score !ppu_addr math matches 8198 if data storage nes:ppu {w_latch:0}
 execute if score !ppu_addr math matches 8198 if data storage nes:ppu {w_latch:1} run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to ppu addr register's low byte","color":"white"}]
 
 execute if score !ppu_addr math matches 8199 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to ppu data at addr ","color":"white"},{"nbt":"addr_reg","storage":"nes:ppu","color":"aqua"}]
+execute if score !ppu_addr math matches 16404 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Wrote from page ","color":"white"},{"nbt":"arg1","storage":"nes:ppu","color":"aqua"},{"text":" to OAM via OAM DMA register.","color":"white"}]

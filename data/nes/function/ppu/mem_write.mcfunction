@@ -16,6 +16,7 @@ execute if score !ppu_addr math matches 8196 run return run function nes:ppu/ram
 execute if score !ppu_addr math matches 8197 run return run function nes:ppu/register/scroll_update
 execute if score !ppu_addr math matches 8198 run return run function nes:ppu/register/addr_update
 execute if score !ppu_addr math matches 8199 run return run function nes:ppu/register/data_update
+execute if score !ppu_addr math matches 16404 run return run function nes:ppu/register/dma_update
 
 # chr rom (will never get accessed by the normal bus)
 execute if score !ppu_addr math matches 0..8191 run function nes:ppu/ram/chr_rom

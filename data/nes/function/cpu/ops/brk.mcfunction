@@ -7,7 +7,8 @@ execute store result storage nes:global arg1 int 1 run scoreboard players operat
 
 # get and push high byte
 data modify storage nes:global arg2 set value 0b1111111100000000
-execute store result storage nes:bus arg1 int 1 run function nes:util/bitwise/and
+execute store result score !cpu_temp math run function nes:util/bitwise/and
+execute store result storage nes:bus arg1 int 1 run scoreboard players operation !cpu_temp math /= !256 math
 function nes:bus/stack_push
 
 # get and push low byte

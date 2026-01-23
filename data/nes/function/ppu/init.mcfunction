@@ -21,7 +21,6 @@ data modify storage nes:ppu oam_data set value 0
 data modify storage nes:ppu scroll_reg set value 0
 data modify storage nes:ppu ppu_addr set value 0
 data modify storage nes:ppu ppu_data set value 0
-data modify storage nes:ppu oam_dma set value 0
 
 # internal registers
 data modify storage nes:ppu w_latch set value 0

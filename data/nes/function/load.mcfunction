@@ -42,7 +42,7 @@ data modify storage nes:global debug set value 0
 function nes:cpu/run_tests
 
 # get raw rom
-function nes:cartridge/roms/alter_ego
+function nes:cartridge/roms/pacman
 # run rom
 function nes:init
 # nes-test auto mode (force pc to 0xC000)
