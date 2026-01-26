@@ -1,0 +1,1 @@
+$return run data get storage nes:ppu system_palette[$(mirror_addr)]

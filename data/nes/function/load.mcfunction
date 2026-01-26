@@ -22,6 +22,7 @@ scoreboard players set !128 math 128
 scoreboard players set !256 math 256
 scoreboard players set !341 math 341
 scoreboard players set !512 math 512
+scoreboard players set !960 math 960
 scoreboard players set !1024 math 1024
 scoreboard players set !2048 math 2048
 scoreboard players set !4096 math 4096
@@ -36,16 +37,16 @@ function nes:util/hexmatchtables
 function nes:util/opmatchtables
 
 # debug mode (logging)
-data modify storage nes:global debug set value 0
+data modify storage nes:global debug set value 1
 
 # run nes logic
 function nes:cpu/run_tests
 
 # get raw rom
-function nes:cartridge/roms/pacman
+function nes:cartridge/roms/nestest
 # run rom
 function nes:init
 # nes-test auto mode (force pc to 0xC000)
-# data modify storage nes:cpu pc set value 0xC000
+data modify storage nes:cpu pc set value 0xC000
 
 tellraw @a { "color": "#FF88FF", "text": "The LegitiNES is Load"}

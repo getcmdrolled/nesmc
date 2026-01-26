@@ -1,13 +1,16 @@
 # get tile num
 $data modify storage nes:ppu tile_num set from storage nes:ppu vram[$(ppu_render_idx)]
 
+# get palette
+function nes:ppu/screen/rendering/background/bg_palette
+
 # get tile pos
-scoreboard players operation !ppu_render_temp2 math = !ppu_render_idx math
-scoreboard players operation !ppu_render_temp2 math %= !32 math
-execute store result storage nes:ppu tile_x int 1 run scoreboard players operation !ppu_render_temp2 math *= !8 math
-scoreboard players operation !ppu_render_temp2 math = !ppu_render_idx math
-scoreboard players operation !ppu_render_temp2 math /= !32 math
-execute store result storage nes:ppu tile_y int 1 run scoreboard players operation !ppu_render_temp2 math *= !8 math
+scoreboard players operation !ppu_render_temp math = !ppu_render_idx math
+scoreboard players operation !ppu_render_temp math %= !32 math
+execute store result storage nes:ppu tile_x int 1 run scoreboard players operation !ppu_render_temp math *= !8 math
+scoreboard players operation !ppu_render_temp math = !ppu_render_idx math
+scoreboard players operation !ppu_render_temp math /= !32 math
+execute store result storage nes:ppu tile_y int 1 run scoreboard players operation !ppu_render_temp math *= !8 math
 
 #tellraw @a [{storage:"nes:ppu",nbt:"tile_x"},", ",{storage:"nes:ppu",nbt:"tile_y"}," -> ",{storage:"nes:ppu",nbt:"tile_num"}]
 

@@ -1,4 +1,4 @@
-# get upper and lower
+# get lower and upper
 $data modify storage nes:ppu screen_temp5 set from storage nes:ppu chr_rom[$(screen_temp)]
 $data modify storage nes:ppu screen_temp6 set from storage nes:ppu chr_rom[$(screen_temp2)]
 
@@ -23,7 +23,8 @@ execute store result storage nes:ppu screen_temp3 int 1 run scoreboard players o
 
 # increment indices
 execute store result storage nes:ppu screen_temp int 1 run scoreboard players operation !screen_temp math += !1 math
-execute store result storage nes:ppu screen_temp2 int 1 run scoreboard players operation !screen_temp2 math += !1 math
+scoreboard players operation !screen_temp2 math = !screen_temp math
+execute store result storage nes:ppu screen_temp2 int 1 run scoreboard players operation !screen_temp2 math += !8 math
 
 # loop time unless 8..
 execute unless score !screen_temp3 math >= !screen_temp7 math run function nes:ppu/screen/rendering/tiles/draw_tile_y with storage nes:ppu
