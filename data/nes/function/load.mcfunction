@@ -37,16 +37,16 @@ function nes:util/hexmatchtables
 function nes:util/opmatchtables
 
 # debug mode (logging)
-data modify storage nes:global debug set value 1
+data modify storage nes:global debug set value 0
 
 # run nes logic
 function nes:cpu/run_tests
 
 # get raw rom
-function nes:cartridge/roms/nestest
+function nes:cartridge/roms/pacman
 # run rom
 function nes:init
 # nes-test auto mode (force pc to 0xC000)
-data modify storage nes:cpu pc set value 0xC000
+# data modify storage nes:cpu pc set value 0xC000
 
 tellraw @a { "color": "#FF88FF", "text": "The LegitiNES is Load"}

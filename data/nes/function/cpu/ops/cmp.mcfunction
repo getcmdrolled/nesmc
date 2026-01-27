@@ -1,12 +1,5 @@
 # get ram index based on mode
-execute if data storage nes:cpu {op:0xC9} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/imm
-execute if data storage nes:cpu {op:0xC5} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpg
-execute if data storage nes:cpu {op:0xD5} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpgx
-execute if data storage nes:cpu {op:0xCD} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/abs
-execute if data storage nes:cpu {op:0xDD} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/absx
-execute if data storage nes:cpu {op:0xD9} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/absy
-execute if data storage nes:cpu {op:0xC1} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/indx
-execute if data storage nes:cpu {op:0xD1} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/indy
+data modify storage nes:bus bus_idx set from storage nes:cpu modeout
 
 # set temp values from register a and mem
 execute store result score !cpu_temp math run data get storage nes:cpu a_reg

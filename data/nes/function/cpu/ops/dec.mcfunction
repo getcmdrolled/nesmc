@@ -1,8 +1,5 @@
 # get ram index based on mode
-execute if data storage nes:cpu {op:0xC6} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpg
-execute if data storage nes:cpu {op:0xD6} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpgx
-execute if data storage nes:cpu {op:0xCE} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/abs
-execute if data storage nes:cpu {op:0xDE} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/absx
+data modify storage nes:bus bus_idx set from storage nes:cpu modeout
 
 # read mem then increment
 execute store result score !cpu_temp math run function nes:bus/mem_read with storage nes:bus

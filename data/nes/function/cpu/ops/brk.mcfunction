@@ -1,9 +1,9 @@
 # return if in testing mode
 execute if data storage nes:cpu {testing:1} run return fail
 
-# get pc (+1 from tick, +1 from here)
+# get pc (+3 from tick, -1 from here)
 execute store result score !addr_temp math run data get storage nes:cpu pc
-execute store result storage nes:global arg1 int 1 run scoreboard players operation !addr_temp math += !1 math
+execute store result storage nes:global arg1 int 1 run scoreboard players operation !addr_temp math -= !1 math
 
 # get and push high byte
 data modify storage nes:global arg2 set value 0b1111111100000000

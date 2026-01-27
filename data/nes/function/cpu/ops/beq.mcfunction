@@ -1,5 +1,5 @@
 # get relative addressing and pc
-execute store result score !cpu_temp math run function nes:cpu/modes/rel
+execute store result score !cpu_temp math run data get storage nes:cpu modeout
 execute store result score !cpu_temp2 math run data get storage nes:cpu pc
 
 # get zero set

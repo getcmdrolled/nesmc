@@ -1,10 +1,16 @@
 execute if data storage nes:global {debug:1} run function nes:cpu/logging/loggerp1
 
-# get and match
-execute store result storage nes:cpu op int 1 run function nes:cpu/util/get_op
-function nes:cpu/util/match_op
+# get and run
+data modify storage nes:bus bus_idx set from storage nes:cpu pc
+execute store result storage nes:cpu op int 1 run function nes:bus/mem_read with storage nes:bus
 
-# get cycle count (it uses macros very sad)
+function nes:cpu/util/match_op with storage nes:cpu
+
+execute store result score !cpu_pc math run data get storage nes:cpu pc
+execute store result storage nes:cpu pc int 1 run scoreboard players operation !cpu_pc math += !1 math
+scoreboard players operation !cpu_op_bytes math -= !1 math
+
+function nes:cpu/util/run_op with storage nes:cpu
 function nes:cpu/util/cycles with storage nes:cpu
 
 # sample interrupts

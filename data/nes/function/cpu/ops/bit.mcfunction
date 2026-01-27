@@ -1,6 +1,5 @@
 # get ram index based on mode
-execute if data storage nes:cpu {op:0x24} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpg
-execute if data storage nes:cpu {op:0x2C} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/abs
+data modify storage nes:bus bus_idx set from storage nes:cpu modeout
 
 # set temp values from register a and mem
 execute store result storage nes:global arg1 int 1 store result storage nes:cpu cpu_temp3 int 1 run function nes:bus/mem_read with storage nes:bus

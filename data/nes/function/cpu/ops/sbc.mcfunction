@@ -1,12 +1,5 @@
 # get ram index based on mode
-execute if data storage nes:cpu {op:0xE9} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/imm
-execute if data storage nes:cpu {op:0xE5} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpg
-execute if data storage nes:cpu {op:0xF5} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpgx
-execute if data storage nes:cpu {op:0xED} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/abs
-execute if data storage nes:cpu {op:0xFD} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/absx
-execute if data storage nes:cpu {op:0xF9} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/absy
-execute if data storage nes:cpu {op:0xE1} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/indx
-execute if data storage nes:cpu {op:0xF1} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/indy
+data modify storage nes:bus bus_idx set from storage nes:cpu modeout
 
 # store register a for overflow logic
 data modify storage nes:cpu cpu_temp set from storage nes:cpu a_reg

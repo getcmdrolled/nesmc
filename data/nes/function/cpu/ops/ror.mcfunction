@@ -2,10 +2,7 @@ data modify storage nes:cpu cpu_temp set value 0
 
 # get ram index (or accumulator) based on mode
 execute if data storage nes:cpu {op:0x6A} run data modify storage nes:cpu cpu_temp set value 1
-execute if data storage nes:cpu {op:0x66} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpg
-execute if data storage nes:cpu {op:0x76} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/zpgx
-execute if data storage nes:cpu {op:0x6E} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/abs
-execute if data storage nes:cpu {op:0x7E} store result storage nes:bus bus_idx int 1 run function nes:cpu/modes/absx
+data modify storage nes:bus bus_idx set from storage nes:cpu modeout
 
 # set temp value from ram or accumulator
 execute if data storage nes:cpu {cpu_temp:1} run data modify storage nes:cpu cpu_temp2 set from storage nes:cpu a_reg
