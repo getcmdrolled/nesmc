@@ -1,5 +1,5 @@
 # get cycles from lookup table
-$execute store result score !cpu_cycles math run data get storage nes:cpu op2cycles[$(op)]
+execute store result score !cpu_cycles math run data get storage nes:cpu opcomb.cycles
 
 # add cycles to cpu
 execute store result score !cpu_cycles2 math run data get storage nes:cpu cycles

@@ -10,8 +10,8 @@ execute store result score !cpu_pc math run data get storage nes:cpu pc
 execute store result storage nes:cpu pc int 1 run scoreboard players operation !cpu_pc math += !1 math
 scoreboard players operation !cpu_op_bytes math -= !1 math
 
-function nes:cpu/util/run_op with storage nes:cpu
-function nes:cpu/util/cycles with storage nes:cpu
+function nes:cpu/util/run_op with storage nes:cpu opcomb
+function nes:cpu/util/cycles
 
 # sample interrupts
 function nes:cpu/util/sample_interrupts
