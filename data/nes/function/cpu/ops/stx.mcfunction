@@ -3,4 +3,4 @@ data modify storage nes:bus bus_idx set from storage nes:cpu modeout
 
 # set ram to register x
 data modify storage nes:bus arg1 set from storage nes:cpu x_reg
-function nes:bus/mem_write with storage nes:bus
+function nes:bus/mem_write

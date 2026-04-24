@@ -5,7 +5,7 @@ function nes:cpu/test_init
 # preset values
 data modify storage nes:bus bus_idx set value 511
 data modify storage nes:bus arg1 set value 67
-function nes:bus/mem_write with storage nes:bus
+function nes:bus/mem_write
 data modify storage nes:cpu sp set value 254
 
 # run

@@ -17,7 +17,7 @@ execute if score !log_bytes math matches 3 run function nes:cpu/logging/arg
 data modify storage nes:cpu log_out append value {"text":"  ","color":"white"}
 
 # yoink pneumonic for assembly equivalent
-function nes:cpu/logging/op_pneumonic_match with storage nes:cpu
+function nes:cpu/logging/op_mnemonic_match with storage nes:cpu
 data modify storage nes:cpu log_out append value {"text":" ","color":"white"}
 
 # get and apply mode for assembly equivalent

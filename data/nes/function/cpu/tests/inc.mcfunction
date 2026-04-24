@@ -5,7 +5,7 @@ function nes:cpu/test_init
 # set additional starting value
 data modify storage nes:bus bus_idx set value 67
 data modify storage nes:bus arg1 set value 41
-function nes:bus/mem_write with storage nes:bus
+function nes:bus/mem_write
 # run
 function nes:cpu/util/run_until_brk
 

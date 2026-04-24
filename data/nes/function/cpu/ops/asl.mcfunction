@@ -25,7 +25,7 @@ execute store result score !cpu_temp math run data get storage nes:cpu cpu_temp2
 execute store result storage nes:cpu cpu_temp2 int 1 run scoreboard players operation !cpu_temp math *= !2 math
 
 data modify storage nes:global arg1 set from storage nes:cpu cpu_temp2
-data modify storage nes:cpu arg2 set value 0b11111111
+data modify storage nes:global arg2 set value 0b11111111
 execute store result storage nes:cpu cpu_temp2 int 1 run function nes:util/bitwise/and
 
 # update flags
@@ -35,4 +35,4 @@ function nes:cpu/util/update_zn
 # readd the value to ram or accumulator
 data modify storage nes:bus arg1 set from storage nes:cpu cpu_temp2
 execute if data storage nes:cpu {cpu_temp:1} run data modify storage nes:cpu a_reg set from storage nes:cpu cpu_temp2
-execute if data storage nes:cpu {cpu_temp:0} run function nes:bus/mem_write with storage nes:bus
+execute if data storage nes:cpu {cpu_temp:0} run function nes:bus/mem_write

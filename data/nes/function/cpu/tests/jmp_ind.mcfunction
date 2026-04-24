@@ -5,10 +5,10 @@ function nes:cpu/test_init
 # set preset ram values
 data modify storage nes:bus bus_idx set value 4112
 data modify storage nes:bus arg1 set value 0x54
-function nes:bus/mem_write with storage nes:bus
+function nes:bus/mem_write
 data modify storage nes:bus bus_idx set value 4113
 data modify storage nes:bus arg1 set value 0xA4
-function nes:bus/mem_write with storage nes:bus
+function nes:bus/mem_write
 
 # run
 function nes:cpu/util/run_until_brk

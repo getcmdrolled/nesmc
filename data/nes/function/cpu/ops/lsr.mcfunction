@@ -30,4 +30,4 @@ function nes:cpu/util/update_zn
 # readd the value to ram or accumulator
 data modify storage nes:bus arg1 set from storage nes:cpu cpu_temp2
 execute if data storage nes:cpu {cpu_temp:1} run data modify storage nes:cpu a_reg set from storage nes:cpu cpu_temp2
-execute if data storage nes:cpu {cpu_temp:0} run function nes:bus/mem_write with storage nes:bus
+execute if data storage nes:cpu {cpu_temp:0} run function nes:bus/mem_write

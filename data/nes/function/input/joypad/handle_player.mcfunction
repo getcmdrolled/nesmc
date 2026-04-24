@@ -1,0 +1,12 @@
+execute if predicate nes:sprint run data modify storage nes:input controller.button_status[2] set value 1
+execute unless predicate nes:sprint run data modify storage nes:input controller.button_status[2] set value 0
+execute if predicate nes:sneak run data modify storage nes:input controller.button_status[3] set value 1
+execute unless predicate nes:sneak run data modify storage nes:input controller.button_status[3] set value 0
+execute if predicate nes:up run data modify storage nes:input controller.button_status[4] set value 1
+execute unless predicate nes:up run data modify storage nes:input controller.button_status[4] set value 0
+execute if predicate nes:down run data modify storage nes:input controller.button_status[5] set value 1
+execute unless predicate nes:down run data modify storage nes:input controller.button_status[5] set value 0
+execute if predicate nes:left run data modify storage nes:input controller.button_status[6] set value 1
+execute unless predicate nes:left run data modify storage nes:input controller.button_status[6] set value 0
+execute if predicate nes:right run data modify storage nes:input controller.button_status[7] set value 1
+execute unless predicate nes:right run data modify storage nes:input controller.button_status[7] set value 0

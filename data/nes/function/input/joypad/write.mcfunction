@@ -1,0 +1,2 @@
+execute store result score !input_temp math run data get storage nes:input arg1
+execute store result storage nes:input controller.strobe int 1 run scoreboard players operation !input_temp math %= !2 math

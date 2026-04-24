@@ -1,3 +1,4 @@
+function nes:input/handle_players
 function nes:cpu/tick
 function nes:cpu/tick
 function nes:cpu/tick

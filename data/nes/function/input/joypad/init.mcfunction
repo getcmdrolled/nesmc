@@ -1,0 +1,2 @@
+data modify storage nes:input controller set value {strobe:false,button_idx:0,button_status:[0,0,0,0,0,0,0,0],type:"joypad"}
+data modify storage nes:input controllers append from storage nes:input controller
