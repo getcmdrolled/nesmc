@@ -1,4 +1,4 @@
-execute if data storage nes:global {debug:1} run function nes:cpu/logging/loggerp1
+execute if data storage nes:global {debug:1} if data storage nes:cpu {debug:1} run function nes:cpu/logging/loggerp1
 
 # get and run
 data modify storage nes:bus bus_idx set from storage nes:cpu pc
@@ -24,4 +24,4 @@ execute if score !cpu_delayed_i math matches 1 if data storage nes:cpu {delayed_
 execute if score !cpu_delayed_i math matches 1 if data storage nes:cpu {delayed_i:0} store result storage nes:cpu status int 1 run function nes:util/bitwise/and
 execute if score !cpu_delayed_i math matches 1 run scoreboard players operation !cpu_delayed_i math -= !1 math
 
-execute if data storage nes:global {debug:1} run function nes:cpu/logging/loggerp2
+execute if data storage nes:global {debug:1} if data storage nes:cpu {debug:1} run function nes:cpu/logging/loggerp2

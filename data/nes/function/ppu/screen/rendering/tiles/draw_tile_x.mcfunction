@@ -22,8 +22,11 @@ execute if data storage nes:ppu {screen_temp7:3} run data modify storage nes:ppu
 
 execute store result storage nes:ppu screen_temp8 int 1 run function nes:ppu/ram/system_palette_read with storage nes:ppu
 
-# set pixel
-$data modify storage nes:ppu screen[$(screen_temp9)] set from storage nes:ppu screen_temp8
+# set pixel if background
+$execute if data storage nes:ppu {tile_state:0} run data modify storage nes:ppu screen[$(screen_temp9)] set from storage nes:ppu screen_temp8
+
+# set pixel unless mirror addr=0 if sprite
+$execute if data storage nes:ppu {tile_state:1} unless data storage nes:ppu {mirror_addr:0} run data modify storage nes:ppu screen[$(screen_temp9)] set from storage nes:ppu screen_temp8
 
 # decrement x index
 execute store result storage nes:ppu screen_temp4 int 1 run scoreboard players operation !screen_temp4 math -= !1 math

@@ -10,9 +10,9 @@ execute store result storage nes:ppu render_temp int 1 run scoreboard players op
 
 # get bank
 data modify storage nes:global arg1 set from storage nes:ppu ctrl_reg
-data modify storage nes:global arg2 set value 0b00010000
+data modify storage nes:global arg2 set value 0b00001000
 execute store result score !ppu_render_temp math run function nes:util/bitwise/and
-execute store result storage nes:ppu bank_num int 1 run scoreboard players operation !ppu_render_temp math /= !16 math
+execute store result storage nes:ppu bank_num int 1 run scoreboard players operation !ppu_render_temp math /= !8 math
 
 # get tile index
 $data modify storage nes:ppu render_temp2 set from storage nes:ppu oam_data[$(render_temp2)]
@@ -33,10 +33,10 @@ $data modify storage nes:ppu render_temp3 set from storage nes:ppu oam_data[$(re
 execute store result score !ppu_render_temp2 math run data get storage nes:ppu render_temp3
 scoreboard players operation !ppu_render_temp2 math %= !4 math
 scoreboard players operation !ppu_render_temp2 math *= !4 math
-scoreboard players operation !ppu_render_temp2 math += !3 math
+scoreboard players operation !ppu_render_temp2 math += !17 math
 
 data modify storage nes:ppu tile_palette set value []
-data modify storage nes:ppu tile_palette append from storage nes:ppu palette_table[0]
+data modify storage nes:ppu tile_palette append value 0
 execute store result storage nes:ppu mirror_addr int 1 run scoreboard players get !ppu_render_temp2 math
 execute store result storage nes:ppu palette_temp int 1 run function nes:ppu/ram/palette_table_read with storage nes:ppu
 data modify storage nes:ppu tile_palette append from storage nes:ppu palette_temp
@@ -47,6 +47,9 @@ execute store result storage nes:ppu mirror_addr int 1 run scoreboard players op
 execute store result storage nes:ppu palette_temp int 1 run function nes:ppu/ram/palette_table_read with storage nes:ppu
 data modify storage nes:ppu tile_palette append from storage nes:ppu palette_temp
 
+# set tile state to sprite
+data modify storage nes:ppu tile_state set value 1
+
 # draw tile (or just upper if 8x16)
 function nes:ppu/screen/rendering/tiles/draw_tile
 
@@ -55,16 +58,3 @@ execute if data storage nes:ppu {render_temp:1} store result score !ppu_render_t
 execute if data storage nes:ppu {render_temp:1} store result storage nes:ppu tile_y int 1 run scoreboard players operation !ppu_render_temp2 math += !16 math
 execute if data storage nes:ppu {render_temp:1} store result storage nes:ppu tile_num int 1 run scoreboard players operation !ppu_render_temp math += !1 math
 execute if data storage nes:ppu {render_temp:1} run function nes:ppu/screen/rendering/tiles/draw_tile
-
-# increment
-scoreboard players operation !ppu_render_idx math += !1 math
-
-# calculate the next indices
-scoreboard players operation !ppu_render_temp math = !ppu_render_idx math
-execute store result storage nes:ppu render_temp int 1 run scoreboard players operation !ppu_render_temp math *= !4 math
-execute store result storage nes:ppu render_temp2 int 1 run scoreboard players operation !ppu_render_temp math += !1 math
-execute store result storage nes:ppu render_temp3 int 1 run scoreboard players operation !ppu_render_temp math += !1 math
-execute store result storage nes:ppu render_temp4 int 1 run scoreboard players operation !ppu_render_temp math += !1 math
-
-# loop unless it's already done 64
-execute unless score !ppu_render_idx math >= !64 math run function nes:ppu/screen/rendering/sprites/render_sprite with storage nes:ppu

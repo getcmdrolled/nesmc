@@ -14,7 +14,8 @@ execute store result storage nes:ppu tile_y int 1 run scoreboard players operati
 
 #tellraw @a [{storage:"nes:ppu",nbt:"tile_x"},", ",{storage:"nes:ppu",nbt:"tile_y"}," -> ",{storage:"nes:ppu",nbt:"tile_num"}]
 
-# render tile
+# render *background* tile
+data modify storage nes:ppu tile_state set value 0
 function nes:ppu/screen/rendering/tiles/draw_tile
 
 # go again

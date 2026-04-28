@@ -6,4 +6,4 @@ function nes:ppu/tick
 
 data modify storage nes:bus nmi_after set from storage nes:cpu nmi
 
-execute if data storage nes:bus {nmi_before:0,nmi_after:1} run function nes:ppu/screen/rendering/background/render_background
+execute if data storage nes:bus {nmi_before:0,nmi_after:1} run function nes:ppu/screen/rendering/all

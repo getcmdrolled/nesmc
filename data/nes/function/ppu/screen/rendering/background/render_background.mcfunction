@@ -9,6 +9,3 @@ execute store result storage nes:ppu ppu_render_idx int 1 run scoreboard players
 
 # loop
 function nes:ppu/screen/rendering/background/render_background_loop with storage nes:ppu
-
-# update screen
-execute as @e[type=item_display,tag=screen] run data modify entity @s item.components."minecraft:custom_model_data".colors set from storage nes:ppu screen

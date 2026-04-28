@@ -1,5 +1,5 @@
 # Logging NMI
-execute if data storage nes:global {debug:1} if data storage nes:cpu {nmi:1} run tellraw @a [{"text":"[CPU] ","color":"gold"},{"text":"Received NMI interrupt, executing.","color":"white"}]
+execute if data storage nes:global {debug:1} if data storage nes:cpu {debug:1} if data storage nes:cpu {nmi:1} run tellraw @a [{"text":"[CPU] ","color":"gold"},{"text":"Received NMI interrupt, executing.","color":"white"}]
 
 # NMI, if this happens it postpones an irq if they both happen at the same time
 execute if data storage nes:cpu {nmi:1} run data modify storage nes:cpu interrupt_addr set value 65530

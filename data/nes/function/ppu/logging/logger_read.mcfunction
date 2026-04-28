@@ -7,3 +7,5 @@ execute if score !ppu_addr math matches 8197 run return run tellraw @a [{"text":
 execute if score !ppu_addr math matches 8198 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed read to write only address (ppu addr register)","color":"white"}]
 execute if score !ppu_addr math matches 8199 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Read ppu data at addr ","color":"white"},{"nbt":"addr_reg","storage":"nes:ppu","color":"aqua"}]
 execute if score !ppu_addr math matches 16404 run return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed read to write only address (oam dma register)","color":"white"}]
+
+return run tellraw @a [{"text":"[PPU] ","color":"light_purple"},{"text":"Failed read to ","color":"white"},{"score":{"name":"!ppu_addr","objective":"math"},"color":"aqua"}]

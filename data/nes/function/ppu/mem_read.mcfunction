@@ -3,7 +3,7 @@
 execute store result score !ppu_addr math run data get storage nes:ppu ppu_idx
 
 # logging
-execute if data storage nes:global {debug:1} run function nes:ppu/logging/logger_read
+execute if data storage nes:global {debug:1} if data storage nes:ppu {debug:1} run function nes:ppu/logging/logger_read
 
 # return 0 on write-only addresses
 execute if score !ppu_addr math matches 8192 run return 0

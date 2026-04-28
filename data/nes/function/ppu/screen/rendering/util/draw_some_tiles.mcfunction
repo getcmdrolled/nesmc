@@ -1,3 +1,4 @@
+data modify storage nes:ppu tile_state set value 0
 data modify storage nes:ppu bank_num set value 1
 
 data modify storage nes:ppu tile_num set value 0

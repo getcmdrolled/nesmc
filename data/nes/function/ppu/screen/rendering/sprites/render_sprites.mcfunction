@@ -8,7 +8,4 @@ execute store result storage nes:ppu render_temp3 int 1 run scoreboard players o
 execute store result storage nes:ppu render_temp4 int 1 run scoreboard players operation !ppu_render_temp math += !1 math
 
 # start loop
-function nes:ppu/screen/rendering/sprites/render_sprite with storage nes:ppu
-
-# update screen
-execute as @e[type=item_display,tag=screen] run data modify entity @s item.components."minecraft:custom_model_data".colors set from storage nes:ppu screen
+function nes:ppu/screen/rendering/sprites/render_sprite_loop

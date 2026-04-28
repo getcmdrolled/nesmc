@@ -12,7 +12,7 @@ execute if score !bus_idx math matches 16404 run function nes:bus/mem/ppu
 execute if score !bus_idx math matches 16404 run return run function nes:ppu/mem_write
 
 # apu (unimplemented)
-execute if score !bus_idx math matches 16384..16405 run return 0
+execute if score !bus_idx math matches 16384..16403 run return 0
 
 # input
 execute if score !bus_idx math matches 16406 run return run function nes:input/write

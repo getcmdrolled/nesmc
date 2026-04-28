@@ -1,3 +1,5 @@
+execute if predicate nes:jump run data modify storage nes:input controller.button_status[0] set value 1
+execute unless predicate nes:jump run data modify storage nes:input controller.button_status[0] set value 0
 execute if predicate nes:sprint run data modify storage nes:input controller.button_status[2] set value 1
 execute unless predicate nes:sprint run data modify storage nes:input controller.button_status[2] set value 0
 execute if predicate nes:sneak run data modify storage nes:input controller.button_status[3] set value 1
