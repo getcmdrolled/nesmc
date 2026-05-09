@@ -1,0 +1,9 @@
+gamerule doMobSpawning false
+gamerule doDaylightCycle false
+gamerule doWeatherCycle false
+gamerule mobGriefing false
+gamerule doFireTick false
+gamerule doImmediateRespawn true
+gamerule keepInventory true
+gamerule maxCommandChainLength 268435456
+gamerule maxCommandForkCount 268435456

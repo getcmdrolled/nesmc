@@ -1,6 +1,19 @@
 {
     "pack": {
         "pack_format": 81,
-        "description": "NES Emulator but its minecraft no way"
+        "description": "NES Emulator but its minecraft no way",
+        "min_format": 69,
+        "max_format": 101,
+        "supported_formats": {"min_inclusive": 69, "max_inclusive": 101}
+    },
+    "overlays": {
+        "entries": [
+            {
+                "directory": "25w44a",
+                "formats": {"min_inclusive": 92, "max_inclusive": 101},
+                "min_format": 92,
+                "max_format": 101
+            }
+        ]
     }
 }

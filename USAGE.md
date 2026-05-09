@@ -8,4 +8,4 @@
     - Just check line 37 on load.mcfunction, should be pretty self-explanatory
 
 ## debug mode
-simply edit load.mcfunction to set debug to 1, mostly just does logging
+simply modify debug settings in load.mcfunction

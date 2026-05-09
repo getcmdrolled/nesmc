@@ -1,0 +1,9 @@
+gamerule spawn_mobs false
+gamerule advance_time false
+gamerule advance_weather false
+gamerule mob_griefing false
+gamerule fire_damage false
+gamerule immediate_respawn true
+gamerule keep_inventory true
+gamerule max_command_sequence_length 268435456
+gamerule max_command_forks 268435456
