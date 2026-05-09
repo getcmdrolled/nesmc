@@ -1,3 +1,9 @@
+# verify sprite rendering is enabled
+data modify storage nes:global arg1 set from storage nes:ppu mask_reg
+data modify storage nes:global arg2 set value 0b00010000
+execute store result score !ppu_render_temp math run function nes:util/bitwise/and
+execute if score !ppu_render_temp math matches 0 run return fail
+
 # set index
 scoreboard players set !ppu_render_idx math 0
 

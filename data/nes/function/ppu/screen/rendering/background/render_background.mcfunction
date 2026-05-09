@@ -1,3 +1,9 @@
+# verify background rendering is enabled
+data modify storage nes:global arg1 set from storage nes:ppu mask_reg
+data modify storage nes:global arg2 set value 0b00001000
+execute store result score !ppu_render_temp math run function nes:util/bitwise/and
+execute if score !ppu_render_temp math matches 0 run return fail
+
 # get bank
 data modify storage nes:global arg1 set from storage nes:ppu ctrl_reg
 data modify storage nes:global arg2 set value 0b00010000

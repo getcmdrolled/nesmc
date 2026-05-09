@@ -45,7 +45,7 @@ data modify storage nes:ppu debug set value 1
 # no more self-written tests (NESTest does a good enough job)
 
 # get raw rom
-function nes:cartridge/roms/accuracy_coin
+function nes:cartridge/roms/pacman
 # run rom
 function nes:init
 # nes-test auto mode (force pc to 0xC000)
