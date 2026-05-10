@@ -1,6 +1,6 @@
 {
     "pack": {
-        "pack_format": 81,
+        "pack_format": 88,
         "description": "NES Emulator but its minecraft no way",
         "min_format": 69,
         "max_format": 101,
@@ -10,7 +10,6 @@
         "entries": [
             {
                 "directory": "25w44a",
-                "formats": {"min_inclusive": 92, "max_inclusive": 101},
                 "min_format": 92,
                 "max_format": 101
             }
