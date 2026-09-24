@@ -28,6 +28,9 @@ $execute if data storage nes:ppu {tile_state:0} run data modify storage nes:ppu 
 # set pixel unless mirror addr=0 if sprite
 $execute if data storage nes:ppu {tile_state:1} unless data storage nes:ppu {mirror_addr:0} run data modify storage nes:ppu screen[$(screen_temp9)] set from storage nes:ppu screen_temp8
 
+# check sprite zero hit
+execute if data storage nes:ppu {tile_state:1} if score !ppu_render_idx math matches 0 run function nes:ppu/screen/rendering/sprites/sprite_zero_hit
+
 # decrement x index
 execute store result storage nes:ppu screen_temp4 int 1 run scoreboard players operation !screen_temp4 math -= !1 math
 

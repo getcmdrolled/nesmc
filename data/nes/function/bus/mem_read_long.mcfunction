@@ -5,7 +5,8 @@ execute store result score !ram_idx math run data get storage nes:bus bus_idx
 execute store result score !ram_low math run function nes:bus/mem_read with storage nes:bus
 
 # increment ram_idx for the high byte
-execute store result storage nes:bus bus_idx int 1 run scoreboard players operation !ram_idx math += !1 math
+scoreboard players operation !ram_idx math += !1 math
+execute store result storage nes:bus bus_idx int 1 run scoreboard players operation !ram_idx math %= !65536 math
 
 # read high byte
 execute store result score !ram_high math run function nes:bus/mem_read with storage nes:bus

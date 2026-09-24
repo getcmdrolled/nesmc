@@ -5,9 +5,11 @@ scoreboard players set !2 math 2
 scoreboard players set !3 math 3
 scoreboard players set !4 math 4
 scoreboard players set !8 math 8
+scoreboard players set !12 math 12
 scoreboard players set !16 math 16
 scoreboard players set !17 math 17
 scoreboard players set !32 math 32
+scoreboard players set !48 math 48
 scoreboard players set !64 math 64
 scoreboard players set !128 math 128
 scoreboard players set !256 math 256

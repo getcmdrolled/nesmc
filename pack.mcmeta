@@ -1,17 +1,22 @@
 {
     "pack": {
-        "pack_format": 88,
+        "pack_format": 107,
         "description": "NES Emulator but its minecraft no way",
         "min_format": 69,
-        "max_format": 101,
-        "supported_formats": {"min_inclusive": 69, "max_inclusive": 101}
+        "max_format": 200,
+        "supported_formats": {"min_inclusive": 69, "max_inclusive": 200}
     },
     "overlays": {
         "entries": [
             {
                 "directory": "25w44a",
                 "min_format": 92,
-                "max_format": 101
+                "max_format": 200
+            },
+            {
+                "directory": "26-2_snap3",
+                "min_format": 102,
+                "max_format": 200
             }
         ]
     }

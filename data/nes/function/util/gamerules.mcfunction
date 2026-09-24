@@ -5,5 +5,5 @@ gamerule mobGriefing false
 gamerule doFireTick false
 gamerule doImmediateRespawn true
 gamerule keepInventory true
-gamerule maxCommandChainLength 268435456
-gamerule maxCommandForkCount 268435456
+gamerule maxCommandChainLength 2147483647
+gamerule maxCommandForkCount 2147483647
