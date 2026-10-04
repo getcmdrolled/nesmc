@@ -16,6 +16,11 @@
             {
                 "directory": "26-2_snap3",
                 "min_format": 102,
+                "max_format": 110
+            },
+            {
+                "directory": "26-3_snap4",
+                "min_format": 111,
                 "max_format": 200
             }
         ]
